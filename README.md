@@ -80,6 +80,23 @@ Fork this repository, build or run a provenance agent, and make at least 1,000 v
 
 8. Submit only your public fork URL in the official campaign comment thread. We will read the campaign information from your repo.
 
+## Fork & Build Submission
+
+```yaml
+fork_and_build:
+  agent_path: "newsprove"
+  public_repo: "https://github.com/Steffdarz/reference-agents"
+  capture_account: "hi@numbersprotocol.io"
+  capture_owner_name: "officialnumbers"
+  capture_asset_wallet: "0xd882059b6A679DE3f28E77eB810D5EaC1C942e95"
+  capture_vault_wallet: "0xdaFf80f4CfEA0F45Be2b77FF0486dbDc9B63abE5"
+  sample_nid: "bafkreib52lpku6c5mgb65kf6tipxysp3y25n4e7evhwsznlf7cbi6s5j7u"
+  sample_verify_url: "https://verify.numbersprotocol.io/asset-profile/bafkreib52lpku6c5mgb65kf6tipxysp3y25n4e7evhwsznlf7cbi6s5j7u"
+  target_sources:
+    - "Hacker News"
+  run_notes: "One-registration dry run for Fork & Build campaign verification."
+```
+
 ## Prerequisites
 
 | Item | Required | Notes |
